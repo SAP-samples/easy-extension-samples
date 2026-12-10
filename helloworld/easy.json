@@ -2,8 +2,8 @@
   "groupId": "com.sap.cx.boosters.easy",
   "id": "helloWorld",
   "name": "Hello World",
-  "version": "2608.0.0",
-  "easyVersion": "2608",
+  "version": "2612.0.0",
+  "easyVersion": "2612",
   "requires": {
     "easy": [],
     "commerce": []
