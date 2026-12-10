@@ -152,8 +152,8 @@ class {Id}Controller implements EasyRestServiceController {
 INSERT_UPDATE EasyRestGroup;name[unique=true]
                            ;{name}
 
-INSERT_UPDATE EasyRest;name[unique=true];easyRestGroup(name);path[unique=true];ssl;method(code);authenticationMethod(code);format(code);contentType(code);springBean;swaggerSummary;swaggerDescription;swaggerParameters[allownull=true];swaggerRequestBody[allownull=true];swaggerResponses[allownull=true];csrf
-                      ;{id};;{id};true;GET;NONE;NONE;JSON;{id}Controller;"GET {name}";"Returns a message from {name}";;;"{
+INSERT_UPDATE EasyRest;name[unique=true];easyRestGroup(name);path[unique=true];method(code);authenticationMethod(code);format(code);contentType(code);springBean;swaggerSummary;swaggerDescription;swaggerParameters[allownull=true];swaggerRequestBody[allownull=true];swaggerResponses[allownull=true];csrf
+                      ;{id};;{id};GET;NONE;NONE;JSON;{id}Controller;"GET {name}";"Returns a message from {name}";;;"{
 ""200"": {
     ""description"": ""Success"",
     ""content"": {

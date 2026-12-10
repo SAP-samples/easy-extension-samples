@@ -84,8 +84,8 @@ easyWebBeans('/easyrest') {
 Append to (or create) `src/main/resources/impex/install/0N-easyrest.impex`:
 
 ```impex
-INSERT_UPDATE EasyRest;name[unique=true];easyRestGroup(name);path[unique=true];ssl;method(code);authenticationMethod(code);format(code);contentType(code);springBean;swaggerSummary;swaggerDescription;swaggerParameters[allownull=true];swaggerRequestBody[allownull=true];swaggerResponses[allownull=true];csrf
-                      ;{endpointName};{groupName};{urlPath};true;{METHOD};{AUTH};NONE;JSON;{beanName};"{swagger summary}";"{swagger description}";"{swaggerParameters}";"{swaggerRequestBody}";"{swaggerResponses}";false
+INSERT_UPDATE EasyRest;name[unique=true];easyRestGroup(name);path[unique=true];method(code);authenticationMethod(code);format(code);contentType(code);springBean;swaggerSummary;swaggerDescription;swaggerParameters[allownull=true];swaggerRequestBody[allownull=true];swaggerResponses[allownull=true];csrf
+                      ;{endpointName};{groupName};{urlPath};{METHOD};{AUTH};NONE;JSON;{beanName};"{swagger summary}";"{swagger description}";"{swaggerParameters}";"{swaggerRequestBody}";"{swaggerResponses}";false
 ```
 
 ### Swagger parameters template (path + query params)
