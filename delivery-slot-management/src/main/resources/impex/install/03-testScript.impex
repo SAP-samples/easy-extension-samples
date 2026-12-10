@@ -1,11 +1,11 @@
 # -----------------------------------------------------------------------
 # Copyright (c) 2022 SAP SE or an SAP affiliate company. All rights reserved.
 # -----------------------------------------------------------------------
-INSERT_UPDATE EasyRestGroup; Name[unique = true]
+INSERT_UPDATE EasyRestGroup; name[unique = true]
                            ; DeliverySlotManagement-Test
 
-INSERT_UPDATE EasyRest; Name[unique = true] ; easyRestGroup(name)         ; Path[unique = true]     ; SSL  ; Method(code); AuthenticationMethod(code); Format(code); ContentType(code); SpringBean; Script; SwaggerSummary; SwaggerDescription; SwaggerParameters[allownull = true]; SwaggerRequestBody[allownull = true]; SwaggerResponses[allownull = true]
-                      ; deliveryServiceTest ; DeliverySlotManagement-Test ; testDeliverySlotService ; true ; GET         ; NONE                      ; NONE        ; TEXT             ;           ; "
+INSERT_UPDATE EasyRest; name[unique = true] ; easyRestGroup(name)         ; path[unique = true]      ; method(code); authenticationMethod(code); format(code); contentType(code); springBean; script; swaggerSummary; swaggerDescription; swaggerParameters[allownull = true]; swaggerRequestBody[allownull = true]; swaggerResponses[allownull = true]
+                      ; deliveryServiceTest ; DeliverySlotManagement-Test ; testDeliverySlotService  ; GET         ; NONE                      ; NONE        ; TEXT             ;           ; "
 import java.time.LocalDate
 import de.hybris.platform.core.PK
 
