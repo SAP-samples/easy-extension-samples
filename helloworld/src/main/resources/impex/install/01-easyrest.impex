@@ -1,8 +1,8 @@
 INSERT_UPDATE EasyRestGroup;name[unique=true]
                            ;Easy
 
-INSERT_UPDATE EasyRest  ;name[unique=true];easyRestGroup(name);path[unique=true];ssl;method(code);authenticationMethod(code);format(code);contentType(code);springBean;script;swaggerSummary;swaggerDescription;swaggerParameters[allownull=true];swaggerRequestBody[allownull=true];swaggerResponses[allownull=true];csrf
-                        ;easyHelloWorld;Easy;easyHelloWorld;true;GET;NONE;NONE;JSON;helloWorldController;;;;"[
+INSERT_UPDATE EasyRest  ;name[unique=true];easyRestGroup(name);path[unique=true];method(code);authenticationMethod(code);format(code);contentType(code);springBean;script;swaggerSummary;swaggerDescription;swaggerParameters[allownull=true];swaggerRequestBody[allownull=true];swaggerResponses[allownull=true];csrf
+                        ;easyHelloWorld;Easy;easyHelloWorld;GET;NONE;NONE;JSON;helloWorldController;;;;"[
     {
         ""in"":""query"",
         ""name"":""firstname"",
