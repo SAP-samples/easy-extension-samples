@@ -49,7 +49,10 @@ class SwaggerController implements EasyRestServiceController {
                 ],
                 security  : [
                         [oauth2_authorization_code: ['basic']],
-                        [oauth2_client_credentials: ['extended']]
+                        [oauth2_client_credentials: ['extended']],
+                        [api_key_auth: []],
+                        [jwt_auth: []],
+                        [basic_auth: []]
                 ],
                 paths     : [:],
                 components: [
@@ -85,11 +88,16 @@ class SwaggerController implements EasyRestServiceController {
                                         in  : 'header',
                                         name: 'x-api-key'
                                 ],
-                                jwt_auth         : [
-                                        type: 'http',
-                                        description: 'JWT Authentication',
-                                        scheme: 'bearer',
+                                jwt_auth                : [
+                                        type        : 'http',
+                                        description : 'JWT Authentication',
+                                        scheme      : 'bearer',
                                         bearerFormat: 'JWT'
+                                ],
+                                basic_auth              : [
+                                        type       : 'http',
+                                        description: 'HTTP Basic Authentication',
+                                        scheme     : 'basic'
                                 ]
                         ]
                 ],
@@ -186,11 +194,15 @@ class SwaggerController implements EasyRestServiceController {
         }
 
         if (authenticationMethod == AuthenticationMethod.API_KEY) {
-            return [[APIKeyAuth: []]]
+            return [[api_key_auth: []]]
         }
 
         if (authenticationMethod == AuthenticationMethod.JWT) {
-            return [[JavaWebTokens: []]]
+            return [[jwt_auth: []]]
+        }
+
+        if (authenticationMethod == AuthenticationMethod.BASIC_AUTH) {
+            return [[basic_auth: []]]
         }
 
         return []
