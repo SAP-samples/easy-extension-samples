@@ -33,25 +33,13 @@ easyCoreBeans {
 
     homeDeliveryModeOrderPopulator(HomeDeliveryModeOrderPopulator)
 
+    // Removed again when the extension is uninstalled
+    addToList('commercePlaceOrderMethodHooks', 'homeDeliveryCommercePlaceOrderMethodHook')
+    addPopulator('orderConverter', 'homeDeliveryModeOrderPopulator')
+
     logger.info "[${extension.id}] registered Spring core beans."
 
 }
-
-logger.info "[${extension.id}] updating 'commercePlaceOrderMethodHooks'  ..."
-
-commercePlaceOrderMethodHooks.removeAll { it.getClass().getSimpleName().equalsIgnoreCase("HomeDeliveryCommercePlaceOrderMethodHook") }
-commercePlaceOrderMethodHooks.add(homeDeliveryCommercePlaceOrderMethodHook)
-
-logger.info "[${extension.id}] updated 'commercePlaceOrderMethodHooks'  ..."
-
-
-logger.info "[${extension.id}] updating order populator for the home delivery mode.. "
-
-orderConverter.getPopulators().removeAll { it.getClass().getSimpleName().equalsIgnoreCase("HomeDeliveryModeOrderPopulator") }
-orderConverter.getPopulators().add(homeDeliveryModeOrderPopulator)
-
-logger.info "[${extension.id}] updated order populator for the home delivery mode.. "
-
 
 easyWebBeans('/easyrest') {
     logger.info "[${extension.id}] registering [/easyrest] Spring beans ..."
