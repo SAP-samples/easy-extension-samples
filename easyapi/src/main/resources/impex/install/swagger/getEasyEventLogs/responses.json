@@ -547,5 +547,20 @@
         }
       }
     }
+  },
+  "404": {
+    "description": "There is no such event",
+    "content": {
+      "application/json": {
+        "example": {
+          "errors": [
+            {
+              "type": "NotFoundError",
+              "message": "EasyEvent with code '00000001' not found!"
+            }
+          ]
+        }
+      }
+    }
   }
 }
