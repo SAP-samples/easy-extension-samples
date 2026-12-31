@@ -32,7 +32,7 @@ The body of an error names its type and the reason: `{"errors": [{"type": "Valid
 | 500 | `EventError` | The action has started and failed. The body also has the `eventId`, and its logs show the reason |
 | 500 | `SystemError` | Any other error of the server |
 
-The files of an extension are checked before its installation starts, also with `?async=true`. What goes wrong after an
+What an extension requires and its files are checked before its installation starts, also with `?async=true`. What goes wrong after an
 asynchronous start is only in the event logs.
 
 ## All extensions of a repository
