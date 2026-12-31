@@ -1,5 +1,6 @@
 package com.sap.cx.boosters.easy.core.api.controllers
 
+import com.fasterxml.jackson.databind.ObjectMapper
 import com.sap.cx.boosters.easy.core.api.data.EasyInstallerEventResponse
 import com.sap.cx.boosters.easy.core.installer.EasyInstaller
 
@@ -30,7 +31,8 @@ abstract class AbstractEasyEventController extends AbstractEasyApiController {
             messageFragment = "repository '$eventData.repository' and extension '$eventData.extensionId'"
         }
         responseBody.message = "${getEventType()} request for $messageFragment ${eventData.async ? 'submitted' : 'processed'}."
-        return responseBody
+        // As text, because the converters of the platform do not know the class of an easy extension
+        return new ObjectMapper().writerWithDefaultPrettyPrinter().writeValueAsString([eventId: responseBody.eventId, message: responseBody.message])
     }
 
     protected abstract String getEventId(Map<String, Object> eventData)
