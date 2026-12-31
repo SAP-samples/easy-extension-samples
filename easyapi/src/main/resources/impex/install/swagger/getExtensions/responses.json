@@ -88,5 +88,20 @@
         ]
       }
     }
+  },
+  "404": {
+    "description": "There is no such repository or extension",
+    "content": {
+      "application/json": {
+        "example": {
+          "errors": [
+            {
+              "type": "NotFoundError",
+              "message": "No easy extension found with id 'demo' in repository 'easy-repository-one'"
+            }
+          ]
+        }
+      }
+    }
   }
 }
