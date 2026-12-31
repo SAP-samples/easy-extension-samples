@@ -5,7 +5,7 @@
     "version": "2612.0.0",
     "easyVersion": "2612",
     "description": "Exposes easy extension framework on rest apis",
-    "documentation": "https://github.tools.sap/cx-boosters/easy-extension-samples/blob/main/easyapi/README.md",
+    "documentation": "https://github.com/SAP-samples/easy-extension-samples/blob/main/easyapi/README.md",
     "authors": [
         "Yannick Robin"
     ],

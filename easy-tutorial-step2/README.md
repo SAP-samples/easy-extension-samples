@@ -22,6 +22,8 @@ Modelling new item types in an Easy extension is a process that requires 2 steps
 - creating the model classes for the new item types
 
 ### easytypes.json
+> **Note:** The type codes of a deployment must be between 10001 and 32767. SAP has reserved many of them, and two types can't have the same one. Easy Extension Framework checks this before it installs the extension, and names the codes that can't be used. The steps of this tutorial and the extension `delivery-slot-management` define the same types, so install only one of them at a time.
+
 This file is roughly the equivalent of standard items.xml files where the datamodel of traditional Commerce extensions is defined. The structure of the file, attribute names, etc. everything mirrors the same components in the items.xml files.
 Let's see an extract of the file:
 ```json
@@ -72,7 +74,7 @@ Let's see an extract of the file:
       "modelClassName": "VehicleModel",
       "deployment": {
         "table": "vehicles",
-        "typecode": "26000",
+        "typecode": "28701",
         "propstable": "vehicleprops"
       },
       "attributes": [
@@ -134,7 +136,7 @@ Let's see an extract of the file:
       "modelClassName": "DeliverySlotModel",
       "deployment": {
         "table": "deliveryslots",
-        "typecode": "26001",
+        "typecode": "28702",
         "propstable": "deliveryslotprops"
       },
       "attributes": [
@@ -282,7 +284,7 @@ Let's see an extract of the file:
       "superType": "GenericItem",
       "deployment": {
         "table": "deliveryslotmanagements",
-        "typecode": "26002",
+        "typecode": "28703",
         "propstable": "deliveryslotmanagementprops"
       },
       "attributes": [

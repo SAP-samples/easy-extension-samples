@@ -45,7 +45,7 @@
       "modelClassName": "VehicleModel",
       "deployment": {
         "table": "vehicles",
-        "typecode": "26000",
+        "typecode": "28701",
         "propstable": "vehicleprops"
       },
       "attributes": [
@@ -107,7 +107,7 @@
       "modelClassName": "DeliverySlotModel",
       "deployment": {
         "table": "deliveryslots",
-        "typecode": "26001",
+        "typecode": "28702",
         "propstable": "deliveryslotprops"
       },
       "attributes": [
@@ -255,7 +255,7 @@
       "superType": "GenericItem",
       "deployment": {
         "table": "deliveryslotmanagements",
-        "typecode": "26002",
+        "typecode": "28703",
         "propstable": "deliveryslotmanagementprops"
       },
       "attributes": [
