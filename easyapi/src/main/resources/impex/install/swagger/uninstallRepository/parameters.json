@@ -1,0 +1,14 @@
+[
+  {
+    "in": "path",
+    "name": "repositoryCode",
+    "description": "Repository code. Actions for all extensions must be allowed for the repository in Backoffice",
+    "required": true
+  },
+  {
+    "in": "query",
+    "name": "async",
+    "description": "Flag to determine if the extensions should be uninstalled asynchronously. Recommended, as all extensions can take long",
+    "required": false
+  }
+]
