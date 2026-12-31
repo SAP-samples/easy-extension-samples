@@ -90,10 +90,10 @@ abstract class AbstractBtpController implements EasyRestServiceController {
                 default:
                     btpResponse = null
             }
-            response.'responseCode' = btpResponse.getStatusCodeValue()
+            response.'responseCode' = btpResponse.getStatusCode().value()
             response.'body' = new JsonBuilder(btpResponse.getBody()).toPrettyString()
         } catch (RestClientResponseException e) {
-            response.'responseCode' = e.getRawStatusCode()
+            response.'responseCode' = e.getStatusCode().value()
             response.'body' = e.getResponseBodyAsString()
         }
         return response

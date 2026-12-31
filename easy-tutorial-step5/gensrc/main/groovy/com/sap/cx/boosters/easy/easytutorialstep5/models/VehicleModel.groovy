@@ -68,7 +68,7 @@ class VehicleModel extends ItemModel {
     *
     * @param value the name
     */
-    @Accessor(qualifier = NAME, type = Accessor.Type.GETTER)
+    @Accessor(qualifier = NAME, type = Accessor.Type.SETTER)
     void setName(final String value) {
         setName(value, null)
     }
@@ -80,7 +80,7 @@ class VehicleModel extends ItemModel {
     * @param loc the value localization key
     * @throws IllegalArgumentException if localization key cannot be mapped to data language
     */
-    @Accessor(qualifier = NAME, type = Accessor.Type.GETTER)
+    @Accessor(qualifier = NAME, type = Accessor.Type.SETTER)
     void setName(final String value, final Locale loc) {
         getPersistenceContext().setLocalizedValue(NAME, loc, value)
     }
