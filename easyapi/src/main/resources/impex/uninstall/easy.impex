@@ -1,6 +1,10 @@
 REMOVE EasyRest; name[unique = true]
                ; swagger
+               ; getRepositories
                ; updateRepository
+               ; installRepository
+               ; reinstallRepository
+               ; uninstallRepository
                ; getExtensions
                ; getExtensionDetails
                ; installExtension

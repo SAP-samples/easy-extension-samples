@@ -1,0 +1,18 @@
+{
+  "description": "The configurations by extension id, for the extensions that need one",
+  "content": {
+    "application/json": {
+      "schema": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "object"
+        }
+      },
+      "example": {
+        "demo": {
+          "site": "electronics"
+        }
+      }
+    }
+  }
+}
