@@ -111,7 +111,7 @@ class HomeDeliveryCommercePlaceOrderMethodHookBtp implements CommercePlaceOrderM
             }
         }
         catch (RestClientResponseException e) {
-            btpResponse = new ResponseEntity<>(e.getResponseBodyAsString(), HttpStatus.valueOf(e.getRawStatusCode()))
+            btpResponse = new ResponseEntity<>(e.getResponseBodyAsString(), HttpStatus.valueOf(e.getStatusCode().value()))
         }
 
         return btpResponse

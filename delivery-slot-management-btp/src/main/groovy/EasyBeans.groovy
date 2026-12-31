@@ -16,24 +16,13 @@ easyCoreBeans {
 
     homeDeliveryModeOrderPopulatorBtp(HomeDeliveryModeOrderPopulatorBtp)
 
+    // Removed again when the extension is uninstalled
+    addToList('commercePlaceOrderMethodHooks', 'homeDeliveryCommercePlaceOrderMethodHookBtp')
+    addPopulator('orderConverter', 'homeDeliveryModeOrderPopulatorBtp')
+
     logger.info "[${extension.id}] registered Spring core beans."
 
 }
-
-logger.info "[${extension.id}] updating 'commercePlaceOrderMethodHooks'  ..."
-
-commercePlaceOrderMethodHooks.removeAll { it.getClass().getSimpleName().equalsIgnoreCase("HomeDeliveryCommercePlaceOrderMethodHookBtp") }
-commercePlaceOrderMethodHooks.add(homeDeliveryCommercePlaceOrderMethodHookBtp)
-
-logger.info "[${extension.id}] updated 'commercePlaceOrderMethodHooks'  ..."
-
-logger.info "[${extension.id}] updating order populator for the home delivery mode.. "
-
-orderConverter.getPopulators().removeAll { it.getClass().getSimpleName().equalsIgnoreCase("HomeDeliveryModeOrderPopulatorBtp") }
-orderConverter.getPopulators().add(homeDeliveryModeOrderPopulatorBtp)
-
-logger.info "[${extension.id}] updated order populator for the home delivery mode.. "
-
 
 easyWebBeans('/easyrest') {
     logger.info "[${extension.id}] registering [/easyrest] Spring beans ..."
@@ -46,6 +35,8 @@ easyWebBeans('/easyrest') {
     changeDeliveryControllerBtp(ChangeDeliveryControllerBtp)
 
     confirmDeliveryControllerBtp(ConfirmDeliveryControllerBtp)
+
+    cancelDeliveryControllerBtp(CancelDeliveryControllerBtp)
 
     logger.info "[${extension.id}] registered Spring core beans ..."
 }

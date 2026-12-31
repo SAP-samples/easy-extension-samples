@@ -74,7 +74,7 @@ class HomeDeliveryModeOrderPopulatorBtp implements Populator<OrderModel, OrderDa
             }
         }
         catch (RestClientResponseException e) {
-            btpResponse = new ResponseEntity<>(Collections.emptyMap(), HttpStatus.valueOf(e.getRawStatusCode()))
+            btpResponse = new ResponseEntity<>(Collections.emptyMap(), HttpStatus.valueOf(e.getStatusCode().value()))
         }
 
         return btpResponse

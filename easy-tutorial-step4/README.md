@@ -26,8 +26,8 @@ You then need to create the Easy Rest Endpoint into the system. You can do it th
 INSERT_UPDATE EasyRestGroup; name[unique = true]
                            ; DeliverySlotManagement
 
-INSERT_UPDATE EasyRest; name[unique = true]; easyRestGroup(name)    ; path[unique = true]                      ; method(code); authenticationMethod(code); format(code); contentType(code); springBean               ; script; swaggerSummary                 ; swaggerDescription                                                ; swaggerParameters[allownull = true]; swaggerRequestBody[allownull = true]; swaggerResponses[allownull = true]; csrf;
-                      ; getAvailableSlots  ; DeliverySlotManagement ; {baseSiteId}/users/{userId}/carts/{cartId}/getAvailableSlots ; GET         ; NONE                      ; NONE        ; JSON             ; availableSlotsController ;       ; "GET available delivery slots" ; "GET available delivery slots for given warehouse and time range" ;"
+INSERT_UPDATE EasyRest; name[unique = true]; easyRestGroup(name)    ; path[unique = true]                      ; method(code); authenticationMethod(code); format(code); contentType(code); springBean               ; swaggerSummary                 ; swaggerDescription                                                ; swaggerParameters[allownull = true]; swaggerRequestBody[allownull = true]; swaggerResponses[allownull = true]; csrf;
+                      ; getAvailableSlots  ; DeliverySlotManagement ; {baseSiteId}/users/{userId}/carts/{cartId}/getAvailableSlots ; GET         ; NONE                      ; NONE        ; JSON             ; availableSlotsController ; "GET available delivery slots" ; "GET available delivery slots for given warehouse and time range" ;"
 [
   {
     ""in"": ""path"",

@@ -66,19 +66,19 @@ Download the [Delivery Slot Management Services on BTP](https://github.com/SAP-s
 
 ### Install SAP Commerce Platform
 
-First thing is then to install the latest 2205 commerce version. Follow the official documentation:
+First thing is then to install the latest `2211-jdk21` version of SAP Commerce, with Java 21. Follow the official documentation:
 
-- [Using the Installer Recipes](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/8be4e0379b294fbabf36d26e7ca4169d/cb3ff964e4784073a70f06165efbac8a.html?locale=en-US&version=v2205) to install using the cx recipe
-- [Installing SAP Commerce Cloud Manually](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/8be4e0379b294fbabf36d26e7ca4169d/8bf5cfea86691014a00e9705a3c84074.html?locale=en-US&version=v2205) to install manually if you know the required extensions to set up the electronics or apparel-uk accelerator
+- [Using the Installer Recipes](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/8be4e0379b294fbabf36d26e7ca4169d/cb3ff964e4784073a70f06165efbac8a.html?locale=en-US) to install using the cx recipe
+- [Installing SAP Commerce Cloud Manually](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/8be4e0379b294fbabf36d26e7ca4169d/8bf5cfea86691014a00e9705a3c84074.html?locale=en-US) to install manually if you know the required extensions to set up the electronics or apparel-uk accelerator
 
 ### Install the Easy Framework
-Install `Easy Extension Framework` as explained in the [documentation](https://sap.github.io/easy-extension-framework/install-for-existing-setup.html).
+Install `Easy Extension Framework` as explained in the [documentation](https://sap.github.io/easy-extension-framework/latest/getting-started/install-for-existing-setup/).
 
 ### Configure Local Easy repository
 Next you'll have to configure the Git repository where the tutorial extension is stored. If you want to play around locally with the extension we suggest you to create a local easy repository that will simplify and speed up your development.
-Follow these [steps](https://sap.github.io/easy-extension-framework/configuring-an-easy-repository-in-backoffice/):
-- Clone locally the [Easy Extension Sample](https://github.tools.sap/cx-boosters/easy-extension-samples/tree/easy-0.2) repository (branch compatible to the installed Easy Extension Framework version. For example: The compatible branch for `v0.x` of Easy Extension Framework is `easy-0.x`).
-- Configure it as the Local Repository as explained in the [documentation](https://sap.github.io/easy-extension-framework/configuring-an-easy-repository-in-backoffice.html#configuring-a-local-repository).
+Follow these [steps](https://sap.github.io/easy-extension-framework/latest/building-blocks/easy-core/easy-repository/configuring-an-easy-repository-in-backoffice/):
+- Clone locally the [Easy Extension Samples](https://github.com/SAP-samples/easy-extension-samples) repository. The branch `main` fits to version `2612` of Easy Extension Framework.
+- Configure it as the Local Repository as explained in the [documentation](https://sap.github.io/easy-extension-framework/latest/building-blocks/easy-core/easy-repository/configuring-an-easy-repository-in-backoffice/#configuring-a-local-repository).
 
 ### Install Delivery Slot Management BTP Easy extension
 Easy extensions have to be installed through the Administration Console:

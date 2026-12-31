@@ -69,7 +69,7 @@ class AvailableSlotsController implements EasyRestServiceController {
         def slotsGroupedByDays = allSlots.groupBy { it.getStarttime().toInstant().atZone(ZoneId.systemDefault()).toLocalDate().getDayOfWeek() }
         def allSlotsData = [
                 totalDays         : slotsGroupedByDays.size(),
-                slotsPerDay       : slotsGroupedByDays.values().stream().findFirst().get().size(),
+                slotsPerDay       : slotsGroupedByDays.isEmpty() ? 0 : slotsGroupedByDays.values().stream().findFirst().get().size(),
                 slotsConfiguration: allSlots.collect {
                     [
                             code     : it.getCode(),

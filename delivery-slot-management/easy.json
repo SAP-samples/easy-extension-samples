@@ -5,7 +5,7 @@
     "version": "2612.0.0",
     "easyVersion": "2612",
     "description": "Extension used fot the Easy tutorial",
-    "documentation": "https://github.com/apanwar/easy-extensions/blob/main/README.md",
+    "documentation": "https://github.com/SAP-samples/easy-extension-samples/blob/main/delivery-slot-management/README.md",
     "authors": [
         "Amit Panwar",
         "Yannick Robin"
