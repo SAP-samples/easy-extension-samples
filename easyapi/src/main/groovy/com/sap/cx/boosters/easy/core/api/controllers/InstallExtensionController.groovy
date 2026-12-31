@@ -5,7 +5,7 @@ class InstallExtensionController extends AbstractEasyEventController {
     @Override
     protected String getEventId(Map<String, Object> eventData) {
         // Also for an asynchronous installation, whose caller would only find it in the event logs
-        easyInstaller.checkContent(eventData.repository as String, eventData.extensionId as String)
+        easyInstaller.checkInstallation(eventData.repository as String, eventData.extensionId as String)
         return easyInstaller.install(eventData.repository as String, eventData.extensionId as String, eventData.configuration as Map<String, Object>, eventData.async as boolean)
     }
 
