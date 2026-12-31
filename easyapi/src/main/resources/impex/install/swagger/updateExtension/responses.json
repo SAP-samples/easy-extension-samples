@@ -8,5 +8,66 @@
         }
       }
     }
+  },
+  "404": {
+    "description": "There is no such repository or extension",
+    "content": {
+      "application/json": {
+        "example": {
+          "errors": [
+            {
+              "type": "NotFoundError",
+              "message": "No easy extension found with id 'demo' in repository 'easy-repository-one'"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "409": {
+    "description": "Another event of the repository or the extension is still running",
+    "content": {
+      "application/json": {
+        "example": {
+          "errors": [
+            {
+              "type": "ConflictError",
+              "message": "An existing repository event is already running. Please try after some time."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "422": {
+    "description": "The request is refused. The message names the reason",
+    "content": {
+      "application/json": {
+        "example": {
+          "errors": [
+            {
+              "type": "ValidationError",
+              "message": "Easy is not enabled."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "500": {
+    "description": "The action has failed. The event logs show the reason",
+    "content": {
+      "application/json": {
+        "example": {
+          "eventId": "00000001",
+          "errors": [
+            {
+              "type": "EventError",
+              "message": "Installation request for repository 'easy-repository-one' and extension 'demo' has failed. The reason is in the logs of event '00000001'."
+            }
+          ]
+        }
+      }
+    }
   }
 }

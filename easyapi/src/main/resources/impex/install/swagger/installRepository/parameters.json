@@ -10,5 +10,11 @@
     "name": "async",
     "description": "Flag to determine if the extensions should be installed asynchronously. Recommended, as all extensions can take long",
     "required": false
+  },
+  {
+    "in": "query",
+    "name": "exclude",
+    "description": "The ids of extensions that are left out, separated by commas. An extension that another one requires can only be left out if it is installed",
+    "required": false
   }
 ]

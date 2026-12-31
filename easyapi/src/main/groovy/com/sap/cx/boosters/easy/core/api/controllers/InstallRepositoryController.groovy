@@ -10,7 +10,7 @@ class InstallRepositoryController extends AbstractEasyEventController {
                 throw new IllegalArgumentException("The configuration of extension '$extensionId' must be an object.")
             }
         }
-        return easyInstaller.installRepository(eventData.repository as String, configurations, eventData.async as boolean)
+        return easyInstaller.installRepository(eventData.repository as String, configurations, eventData.exclude as Set<String>, eventData.async as boolean)
     }
 
     @Override
