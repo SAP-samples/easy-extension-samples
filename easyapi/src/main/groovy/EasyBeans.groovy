@@ -12,6 +12,12 @@ easyWebBeans('/easyrest') {
 
     updateRepositoryController(UpdateRepositoryController)
 
+    installRepositoryController(InstallRepositoryController)
+
+    reinstallRepositoryController(ReInstallRepositoryController)
+
+    uninstallRepositoryController(UninstallRepositoryController)
+
     getExtensionsController(GetExtensionsController)
 
     getExtensionDetailsController(GetExtensionDetailsController)

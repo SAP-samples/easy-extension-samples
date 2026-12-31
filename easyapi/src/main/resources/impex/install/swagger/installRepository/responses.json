@@ -1,0 +1,28 @@
+{
+  "200": {
+    "description": "The request was accepted. The event logs show the result for each extension",
+    "content": {
+      "application/json": {
+        "example": {
+          "eventId": "00000001",
+          "message": "Full installation request for repository 'easy-repository-one' submitted."
+        }
+      }
+    }
+  },
+  "500": {
+    "description": "Nothing was changed. The message names all reasons, such as a missing dependency",
+    "content": {
+      "application/json": {
+        "example": {
+          "errors": [
+            {
+              "type": "SystemError",
+              "message": "Extension 'demo' requires 'demobase', which is not installed and not part of this installation."
+            }
+          ]
+        }
+      }
+    }
+  }
+}
